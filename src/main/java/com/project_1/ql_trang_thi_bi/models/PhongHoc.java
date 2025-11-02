@@ -38,7 +38,7 @@ public class PhongHoc {
     @Column(name = "suc_chua")
     private Integer sucChua;
 
-    @OneToMany(mappedBy = "phong", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    @OneToMany(mappedBy = "phongHoc", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
     private List<ThietBi> thietBis;
 
     @ManyToOne
