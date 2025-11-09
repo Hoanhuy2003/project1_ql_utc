@@ -23,12 +23,12 @@ public class PhieuKiemKe {
     @Column(name = "so_phieu_kk", unique = true, nullable = false)
     private String soPhieuKk;
 
-    @ManyToOne
-    @JoinColumn(name = "ma_don_vi")
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "ma_don_vi", nullable = false)
     private DonVi donVi;
 
-    @ManyToOne
-    @JoinColumn(name = "nguoi_kiem_ke")
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "nguoi_kiem_ke", nullable = false)
     private NguoiDung nguoiKiemKe;
 
     @Column(name = "ngay_kiem_ke")
@@ -37,7 +37,7 @@ public class PhieuKiemKe {
     @Column(name = "ghi_chu")
     private String ghiChu;
 
-    @OneToMany(mappedBy = "phieuKiemKe", cascade = CascadeType.ALL)
+    @OneToMany(mappedBy = "phieuKiemKe", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<ChiTietKiemKe> chiTietKiemKeList;
 
 }

@@ -1,5 +1,6 @@
 package com.project_1.ql_trang_thi_bi.models;
 
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -12,6 +13,8 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @NoArgsConstructor
 @Table(name = "nguoi_dung")
+@JsonIgnoreProperties({"hibernateLazyInitializer", "handler"})
+
 public class NguoiDung {
 
     @Id

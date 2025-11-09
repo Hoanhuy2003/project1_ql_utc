@@ -1,6 +1,7 @@
 package com.project_1.ql_trang_thi_bi.dtos;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
+import com.project_1.ql_trang_thi_bi.enums.TrangThaiLichSu;
 import lombok.*;
 
 import java.math.BigDecimal;
@@ -20,11 +21,11 @@ public class LichSuThietBiDTO {
     @JsonProperty("ma_thiet_bi")
     private String maThietBi;
 
-    @JsonProperty("ten_thiet_bi")
-    private String tenThietBi;
+//    @JsonProperty("ten_thiet_bi")
+//    private String tenThietBi;
 
     @JsonProperty("loai_su_kien")
-    private String loaiSuKien;
+    private TrangThaiLichSu loaiSuKien;
 
     @JsonProperty("ngay_su_kien")
     private LocalDateTime ngaySuKien;

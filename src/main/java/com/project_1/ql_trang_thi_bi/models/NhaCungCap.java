@@ -1,5 +1,6 @@
 package com.project_1.ql_trang_thi_bi.models;
 
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
@@ -13,6 +14,8 @@ import lombok.*;
 @AllArgsConstructor
 @NoArgsConstructor
 @Table(name = "nha_cung_cap")
+@JsonIgnoreProperties({"hibernateLazyInitializer", "handler"})
+
 public class NhaCungCap {
 
     @Id
